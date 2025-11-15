@@ -1,0 +1,18 @@
+*{
+    background-color: crimson;
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+.header{
+    height:100vh;
+    width: 100%;
+    background-image: url();
+}
+h1{
+    color:black;
+    text-align: center;
+}
+h2{
+    font-style: italic;
+}
